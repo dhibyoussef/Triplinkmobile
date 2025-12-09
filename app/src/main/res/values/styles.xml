@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Buttons: use simple base style, no Material3 widget parent -->
+    <style name="PrimaryButton">
+        <item name="android:backgroundTint">@color/primary_purple</item>
+        <item name="android:textColor">@color/text_white</item>
+        <item name="android:textSize">@dimen/text_md</item>
+        <item name="android:paddingLeft">@dimen/spacing_lg</item>
+        <item name="android:paddingRight">@dimen/spacing_lg</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+    </style>
+
+    <style name="SecondaryButton">
+        <item name="android:backgroundTint">@android:color/transparent</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_md</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+    </style>
+
+    <!-- Text field -->
+    <style name="OutlinedTextField">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_light</item>
+        <item name="android:textSize">@dimen/text_md</item>
+        <item name="android:padding">@dimen/spacing_md</item>
+    </style>
+
+    <!-- Text appearances -->
+    <style name="HeadingLarge">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_lg</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="HeadingMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_md</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BodyLarge">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_md</item>
+    </style>
+
+    <style name="BodyMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">@dimen/text_sm</item>
+    </style>
+
+    <style name="BodySmall">
+        <item name="android:textColor">@color/text_light</item>
+        <item name="android:textSize">@dimen/text_xs</item>
+    </style>
+</resources>
